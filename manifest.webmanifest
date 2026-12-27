@@ -1,0 +1,115 @@
+{
+  "id": "hv-hunt-app",
+  "name": "HV Hunt",
+  "short_name": "HV Hunt",
+  "description": "A free, private job tracker by HV Verse. Every job, follow-up and interview in one place.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F3F5FB",
+  "theme_color": "#F3F5FB",
+  "categories": [
+    "business",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "app/icons/hv-hunt-any-192-v2.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "app/icons/hv-hunt-any-512-v2.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "app/icons/hv-hunt-maskable-192-v2.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "app/icons/hv-hunt-maskable-512-v2.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Add",
+      "url": "./#add",
+      "icons": [
+        {
+          "src": "app/icons/hv-hunt-any-192-v2.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Jobs",
+      "url": "./#jobs",
+      "icons": [
+        {
+          "src": "app/icons/hv-hunt-any-192-v2.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Follow-ups",
+      "url": "./#followups",
+      "icons": [
+        {
+          "src": "app/icons/hv-hunt-any-192-v2.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Calendar",
+      "url": "./#calendar",
+      "icons": [
+        {
+          "src": "app/icons/hv-hunt-any-192-v2.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "app/shots/phone-1.png",
+      "sizes": "780x1688",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "What to do now"
+    },
+    {
+      "src": "app/shots/phone-2.png",
+      "sizes": "780x1688",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "All your jobs"
+    },
+    {
+      "src": "app/shots/phone-3.png",
+      "sizes": "780x1688",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Your calendar"
+    },
+    {
+      "src": "app/shots/wide-1.png",
+      "sizes": "1440x900",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "HV Hunt on a computer"
+    }
+  ]
+}
