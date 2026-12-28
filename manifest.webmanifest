@@ -8,7 +8,7 @@
   "start_url": "./?source=pwa",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#F3F5FB",
+  "background_color": "#0B0B10",
   "theme_color": "#F3F5FB",
   "categories": [
     "business",
